@@ -1,0 +1,8 @@
+fork others repo on github to your own repo,
+git clone your repo, not others 
+
+git remote -v # check the origin is your repo, not the others
+git checkout -b new-branch
+ssh -T git@github.com
+git remote set-url origin git@github.com:your-name/fork-repo.git
+git push --set-upstream origin new-branch
